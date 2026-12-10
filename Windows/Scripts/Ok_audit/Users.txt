@@ -1,0 +1,8 @@
+=== C:\Users ===
+*\AppData\Local\Programs\
+*\AppData\Local\Logi\
+*\AppData\Local\Microsoft\
+*\AppData\Roaming\Adobe\
+*\AppData\Roaming\PrismLauncher\
+*\AppData\Local\Discord\
+*\AppData\Local\PowerToys\

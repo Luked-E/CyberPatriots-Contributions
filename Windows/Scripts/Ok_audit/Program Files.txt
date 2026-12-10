@@ -1,0 +1,18 @@
+Common Files\
+desktop.ini
+Internet Explorer\
+Microsoft GameInput\
+ModifiableWindowsApps\
+MSBuild\
+Reference Assemblies\
+Uninstall Information\
+Windows Defender Advanced Threat Protection\
+Windows Defender\
+Windows Kits\
+Windows Mail\
+Windows Media Player\
+Windows NT\
+Windows Photo Viewer\
+Windows Sidebar\
+WindowsApps\
+WindowsPowerShell\

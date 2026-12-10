@@ -105,6 +105,13 @@
               "description": "System file integrity repair"
             }
           ]
+        },
+        {
+          "id": "directory_audit",
+          "title": "Directory Contents Audit",
+          "description": "Reports files and folders not listed in the Ok_audit safe lists.",
+          "script_path": "Sub_Scripts\\1_12_DirectoryAudit.ps1",
+          "options": []
         }
       ]
     },

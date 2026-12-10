@@ -843,7 +843,7 @@ Get-SmbOpenFile | Format-Table -AutoSize
 
 ---
 
-## 1.11 File System, Drive Security & Prohibited Media Files
+## 1.11 File System & Drive Security
 
 ### 1. Operating System File Integrity Repair (SFC & DISM)
 ```cmd

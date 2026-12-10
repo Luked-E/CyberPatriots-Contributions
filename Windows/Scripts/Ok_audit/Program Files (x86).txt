@@ -1,0 +1,16 @@
+Common Files\
+desktop.ini
+Internet Explorer\
+Microsoft.NET\
+Microsoft\
+MSBuild\
+Reference Assemblies\
+Uninstall Information\
+Windows Defender\
+Windows Mail\
+Windows Media Player\
+Windows NT\
+Windows Photo Viewer\
+Windows Sidebar\
+WindowsInstallationAssistant\
+WindowsPowerShell\
